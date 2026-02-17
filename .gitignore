@@ -1,0 +1,25 @@
+# Build artifacts
+spring-boot-app/target/
+dotnet-app/bin/
+dotnet-app/obj/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test results (optional - remove if you want to commit them)
+load-tests/results/*.json
+load-tests/results/*.html
+
+# Docker
+.dockerignore
+
+# Logs
+*.log
